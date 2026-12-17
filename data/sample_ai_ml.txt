@@ -1,0 +1,17 @@
+Artificial Intelligence and Machine Learning
+
+Artificial Intelligence is a branch of computer science that focuses on building machines capable of performing tasks that normally require human intelligence. The term "artificial intelligence" was coined by John McCarthy in 1956 at the Dartmouth Conference. Alan Turing had already proposed a famous test in 1950 to judge whether a machine can show intelligent behaviour. Today, artificial intelligence is used in search engines, voice assistants, and recommendation systems.
+
+Machine Learning is a subset of Artificial Intelligence that enables computers to learn from data without being explicitly programmed. Arthur Samuel popularised the term machine learning at IBM in 1959. Machine learning algorithms improve their performance by identifying patterns in large datasets. These algorithms need large amounts of data because they cannot learn useful patterns from only a few examples.
+
+There are three main types of machine learning: supervised learning, unsupervised learning, and reinforcement learning. Supervised learning uses labeled data to train a model that predicts outcomes. Unsupervised learning discovers hidden structures in unlabeled data. Reinforcement learning trains an agent to make decisions by rewarding correct actions and penalizing wrong ones.
+
+Deep Learning is a specialized area of machine learning that uses artificial neural networks with many layers. Neural networks are inspired by the structure of the human brain. Deep learning models achieved major breakthroughs in image recognition after 2012, when a network called AlexNet won the ImageNet competition. In 2016, AlphaGo defeated the world champion Lee Sedol in Seoul.
+
+Natural Language Processing is a field of artificial intelligence that helps computers understand, interpret, and generate human language. NLP is used in applications such as chatbots, machine translation, and sentiment analysis. Researchers at Google introduced the Transformer architecture in 2017. Transformers have become the dominant architecture for modern language models.
+
+Overfitting occurs when a model learns the training data too well and performs poorly on new data. Regularization techniques reduce overfitting by penalizing overly complex models. Data quality is important because poor data produces unreliable predictions. The performance of a classification model is measured using metrics such as accuracy, precision, and recall.
+
+Artificial intelligence is transforming healthcare. Doctors use AI systems to detect diseases such as cancer in medical images at an early stage. Hospitals also use machine learning to predict which patients may need urgent care. However, the use of AI in healthcare raises ethical concerns because algorithms can inherit bias from the data used to train them. Patient privacy is another challenge because medical data is highly sensitive. Therefore, developers must test AI systems carefully before they are used in hospitals.
+
+Computer vision allows machines to interpret images and videos. Self-driving cars rely on computer vision to recognize pedestrians, traffic signs, and other vehicles. Companies such as Tesla and Waymo are developing autonomous vehicles in the United States. Banks apply machine learning to detect fraud by spotting unusual transactions. OpenAI released ChatGPT in November 2022, and the chatbot reached millions of users within weeks.
